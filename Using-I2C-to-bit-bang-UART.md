@@ -1,6 +1,7 @@
-> This requires that the servo be programmed to operate at 100,000 baud.
+> ~~This requires that the servo be programmed to operate at 100,000 baud.
 > Use a programmer such as my Raspberry Pi Pico script to write
-> `0x013` to register `0x02`.
+> `0x013` to register `0x02`.~~
+> Cannot change baud rate on some servos, need a new plan...
 
 
 ### Methods
